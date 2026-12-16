@@ -1,0 +1,8 @@
+--- 2026-12-16T18:11:09.8842935+01:00 ---
+OK|HIDClass|Urz퉐zenie wej쐁iowe USB|USB\VID_092B&PID_3211
+OK|HIDClass|Urz퉐zenie wej쐁iowe USB|USB\VID_092B&PID_3220
+--- 2026-12-16T18:13:00.2221318+01:00 ---
+OK|HIDClass|Urz퉐zenie wej쐁iowe USB|USB\VID_092B&PID_3211
+--- 2026-12-16T18:13:16.1612180+01:00 ---
+OK|HIDClass|Urz퉐zenie wej쐁iowe USB|USB\VID_092B&PID_3211
+OK|HIDClass|Urz퉐zenie wej쐁iowe USB|USB\VID_092B&PID_3220

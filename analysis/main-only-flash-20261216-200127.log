@@ -1,0 +1,21 @@
+2026-12-16 20:01:27.655 +01:00 Verified main component SHA-256: 885A44CFE0D20F3ACE64EDE34BAFC9EC904E039D8171FF637DED05C96640942F
+2026-12-16 20:01:27.664 +01:00 Experimental main-only flash. Voice and mesh components will not be sent.
+2026-12-16 20:01:27.797 +01:00 Version query response data before: 04-05-02-01
+2026-12-16 20:01:27.798 +01:00 Sending begin (05, selector 00).
+2026-12-16 20:01:30.029 +01:00 Data acknowledged: 106995/1062186 bytes (10%).
+2026-12-16 20:01:32.216 +01:00 Data acknowledged: 212971/1062186 bytes (20%).
+2026-12-16 20:01:34.407 +01:00 Data acknowledged: 318947/1062186 bytes (30%).
+2026-12-16 20:01:36.595 +01:00 Data acknowledged: 424923/1062186 bytes (40%).
+2026-12-16 20:01:38.801 +01:00 Data acknowledged: 531918/1062186 bytes (50%).
+2026-12-16 20:01:40.999 +01:00 Data acknowledged: 637894/1062186 bytes (60%).
+2026-12-16 20:01:43.185 +01:00 Data acknowledged: 743870/1062186 bytes (70%).
+2026-12-16 20:01:45.381 +01:00 Data acknowledged: 849846/1062186 bytes (80%).
+2026-12-16 20:01:47.594 +01:00 Data acknowledged: 956841/1062186 bytes (90%).
+2026-12-16 20:01:49.786 +01:00 Data acknowledged: 1062186/1062186 bytes (100%).
+2026-12-16 20:01:49.786 +01:00 Sending end (07).
+2026-12-16 20:01:49.807 +01:00 Sending experimental main-only finalization (08).
+2026-12-16 20:01:49.827 +01:00 Finalization acknowledged. This does not establish persistent flash contents.
+2026-12-16 20:01:49.828 +01:00 Waiting 65 seconds before re-identification, as in the original updater.
+2026-12-16 20:02:54.951 +01:00 Version query response data after: 04-05-02-01
+2026-12-16 20:02:54.951 +01:00 Version response unchanged.
+2026-12-16 20:02:54.953 +01:00 Version query is not flash readback; test device startup separately.

@@ -1,0 +1,295 @@
+SYMBOL HidD_SetOutputReport @ EXTERNAL:000000b4
+  CALLER HidD_SetOutputReport @ 00797ee0 from 00797ee0 thunk=true
+  CALLER FUN_004be190 @ 004be190 from 004be1a6 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be3ae thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be5e4 thunk=false
+SYMBOL HidD_GetInputReport @ EXTERNAL:000000b5
+  CALLER HidD_GetInputReport @ 00797ee6 from 00797ee6 thunk=true
+  CALLER FUN_004be1c0 @ 004be1c0 from 004be261 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be410 thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be654 thunk=false
+SYMBOL HidD_SetOutputReport @ 00797ee0
+  CALLER FUN_004be190 @ 004be190 from 004be1a6 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be3ae thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be5e4 thunk=false
+SYMBOL HidD_GetInputReport @ 00797ee6
+  CALLER FUN_004be1c0 @ 004be1c0 from 004be261 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be410 thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be654 thunk=false
+SYMBOL PTR_HidD_SetOutputReport_007f6114 @ 007f6114
+  CALLER HidD_SetOutputReport @ 00797ee0 from 00797ee0 thunk=true
+  CALLER FUN_004be190 @ 004be190 from 004be1a6 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be3ae thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be5e4 thunk=false
+SYMBOL PTR_HidD_GetInputReport_007f6118 @ 007f6118
+  CALLER HidD_GetInputReport @ 00797ee6 from 00797ee6 thunk=true
+  CALLER FUN_004be1c0 @ 004be1c0 from 004be261 thunk=false
+  CALLER FUN_004be330 @ 004be330 from 004be410 thunk=false
+  CALLER FUN_004be510 @ 004be510 from 004be654 thunk=false
+CRASH 00768bed function=FUN_00768bc0
+TARGET COUNT 5
+
+=== FUNCTION FUN_004be190 @ 004be190 ===
+
+undefined4 FUN_004be190(undefined4 *param_1,int param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  *(undefined1 *)(param_2 + 1) = 0x3c;
+  cVar1 = HidD_SetOutputReport(*param_1,param_2,0x3e);
+  if (cVar1 == '\0') {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+
+
+=== FUNCTION FUN_004be1c0 @ 004be1c0 ===
+
+void FUN_004be1c0(undefined4 *param_1,char *param_2,int param_3)
+
+{
+  byte bVar1;
+  char cVar2;
+  int local_6c;
+  int local_68;
+  char local_5c;
+  char local_5b;
+  undefined1 local_5a [62];
+  uint local_1c;
+  int local_18;
+  char local_11;
+  char *local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_1c = DAT_008b87f8 ^ (uint)(local_5a + 0x56);
+  bVar1 = param_2[1];
+  local_c = 0;
+  local_68 = 0;
+  local_8 = param_3;
+  local_6c = 0;
+  local_11 = '\0';
+  local_10 = param_2;
+  timeBeginPeriod(1);
+  Sleep(1);
+  timeEndPeriod(1);
+  while (local_68 < local_8) {
+    local_68 = local_68 + 1;
+    memset(&local_5c,0,0x3e);
+    local_5c = '\x02';
+    HidD_GetInputReport(*param_1,&local_5c,0x3e);
+    cVar2 = local_5b;
+    if (local_5b != '\0') {
+      if (local_11 == '\0') {
+        *local_10 = local_5c;
+        local_11 = '\x01';
+      }
+      memcpy(local_10 + local_6c + 2,local_5a,(int)local_5b);
+      local_6c = cVar2 + local_6c;
+      local_10[1] = (char)local_6c;
+      local_18 = (uint)bVar1 - local_6c;
+      if (local_18 < 1) break;
+    }
+    timeBeginPeriod(1);
+    Sleep(1);
+    timeEndPeriod(1);
+  }
+  __security_check_cookie(local_1c ^ (uint)(local_5a + 0x56));
+  return;
+}
+
+
+
+=== FUNCTION FUN_004be330 @ 004be330 ===
+
+void FUN_004be330(undefined4 *param_1,int param_2,char *param_3,int param_4)
+
+{
+  byte bVar1;
+  char cVar2;
+  int local_68;
+  int local_64;
+  char local_58;
+  char local_57;
+  undefined1 local_56 [62];
+  uint local_18;
+  int local_14;
+  char local_d;
+  char *local_c;
+  undefined4 local_8;
+  
+  local_18 = DAT_008b87f8 ^ (uint)(local_56 + 0x52);
+  bVar1 = param_3[1];
+  local_64 = 0;
+  local_8 = param_4 / 5;
+  local_68 = 0;
+  local_d = '\0';
+  local_c = param_3;
+  memset(&local_58,0,0x3e);
+  memset(param_3,0,0x3e);
+  param_3[3] = -1;
+  *(undefined1 *)(param_2 + 1) = 0x3c;
+  cVar2 = HidD_SetOutputReport(*param_1,param_2,0x3e);
+  if (cVar2 != '\0') {
+    Sleep(5);
+    while (local_64 < local_8) {
+      local_64 = local_64 + 1;
+      memset(&local_58,0,0x3e);
+      local_58 = '\x02';
+      HidD_GetInputReport(*param_1,&local_58,0x3e);
+      cVar2 = local_57;
+      if (local_57 == '\0') {
+LAB_004be48c:
+        Sleep(5);
+      }
+      else {
+        if (local_d == '\0') {
+          *local_c = local_58;
+          local_d = '\x01';
+        }
+        memcpy(local_c + local_68 + 2,local_56,(int)local_57);
+        local_68 = cVar2 + local_68;
+        local_c[1] = (char)local_68;
+        local_14 = (uint)bVar1 - local_68;
+        if (0 < local_14) goto LAB_004be48c;
+        if ((((local_14 < 0) || (*param_3 != '\x02')) || (param_3[2] != *(char *)(param_2 + 2))) ||
+           ((param_3[3] == '\0' || (param_3[3] != '\x01')))) break;
+        local_64 = 0;
+        local_8 = 20000;
+        local_68 = 0;
+        local_d = '\0';
+      }
+    }
+  }
+  __security_check_cookie(local_18 ^ (uint)(local_56 + 0x52));
+  return;
+}
+
+
+
+=== FUNCTION FUN_004be510 @ 004be510 ===
+
+void __fastcall
+FUN_004be510(undefined4 param_1,uint param_2,undefined4 *param_3,uint param_4,byte *param_5)
+
+{
+  int iVar1;
+  char cVar2;
+  uint extraout_EDX;
+  uint extraout_EDX_00;
+  uint extraout_EDX_01;
+  int iVar3;
+  int iVar4;
+  byte local_60;
+  char local_5f;
+  undefined1 local_5e [62];
+  uint local_20;
+  int local_1c;
+  char local_15;
+  byte *local_14;
+  undefined4 local_10;
+  uint local_c;
+  undefined4 local_8;
+  
+  local_20 = DAT_008b87f8 ^ (uint)(local_5e + 0x5a);
+  local_10 = 0;
+  iVar4 = 0;
+  local_8 = 10000;
+  iVar3 = 0;
+  local_15 = '\0';
+  local_14 = param_5;
+  local_c = 0;
+LAB_004be55c:
+  if (local_c < 0x1a) {
+    local_10 = 0;
+    iVar4 = 0;
+    iVar3 = 0;
+    local_15 = '\0';
+    if (*(uint *)(&DAT_008b8078 + local_c * 8) != (uint)*(byte *)(param_4 + 2)) goto LAB_004be553;
+    *(undefined1 *)(param_4 + 1) = 0x3c;
+    iVar1 = *(int *)(&DAT_008b807c + local_c * 8);
+    memset(&local_60,0,0x3e);
+    memset(param_5,0,0x3e);
+    param_5[3] = 0xff;
+    cVar2 = HidD_SetOutputReport(*param_3,param_4,0x3e);
+    if (cVar2 != '\0') {
+      timeBeginPeriod(1);
+      Sleep(1);
+      timeEndPeriod(1);
+      param_2 = extraout_EDX;
+      do {
+        if (local_8 <= iVar4) goto LAB_004be736;
+        iVar4 = iVar4 + 1;
+        memset(&local_60,0,0x3e);
+        local_60 = 2;
+        HidD_GetInputReport(*param_3,&local_60,0x3e);
+        cVar2 = local_5f;
+        if (local_5f != '\0') {
+          if (local_15 == '\0') {
+            *local_14 = local_60;
+            local_15 = '\x01';
+          }
+          memcpy(local_14 + iVar3 + 2,local_5e,(int)local_5f);
+          iVar3 = cVar2 + iVar3;
+          local_14[1] = (byte)iVar3;
+          local_1c = (iVar1 + 2) - iVar3;
+          if (local_1c < 1) goto LAB_004be6c3;
+        }
+        timeBeginPeriod(1);
+        Sleep(1);
+        timeEndPeriod(1);
+        param_2 = extraout_EDX_00;
+      } while( true );
+    }
+    param_2 = 0;
+  }
+  goto LAB_004be736;
+LAB_004be6c3:
+  if (-1 < local_1c) {
+    param_2 = (uint)*param_5;
+    if ((param_2 == 2) && (param_2 = param_4, param_5[2] == *(byte *)(param_4 + 2))) {
+      param_2 = (uint)param_5[3];
+    }
+LAB_004be736:
+    __security_check_cookie(local_20 ^ (uint)(local_5e + 0x5a),param_2,iVar3,iVar4);
+    return;
+  }
+LAB_004be553:
+  Sleep(0);
+  local_c = local_c + 1;
+  param_2 = extraout_EDX_01;
+  goto LAB_004be55c;
+}
+
+
+
+=== FUNCTION FUN_00768bc0 @ 00768bc0 ===
+
+void __fastcall FUN_00768bc0(CWinApp *param_1)
+
+{
+  undefined4 *puVar1;
+  
+  *(undefined ***)param_1 = CUpdaterApp::vftable;
+  puVar1 = *(undefined4 **)(param_1 + 0xa8);
+  if (puVar1 != (undefined4 *)0x0) {
+    GdipDeleteFontFamily(*puVar1);
+    GdipFree(puVar1);
+  }
+  puVar1 = *(undefined4 **)(param_1 + 0xac);
+  if (puVar1 != (undefined4 *)0x0) {
+    GdipDeleteFontFamily(*puVar1);
+    GdipFree(puVar1);
+  }
+  CWinApp::~CWinApp(param_1);
+  return;
+}
+
+

@@ -1,0 +1,149 @@
+
+=== FUNCTION FUN_006f93d0 @ 006f93d0 ===
+
+ushort FUN_006f93d0(char *param_1,int param_2)
+
+{
+  int local_c;
+  ushort local_8;
+  
+  local_8 = 0;
+  if (param_2 < 0) {
+    local_8 = 0;
+  }
+  else {
+    for (local_c = 0; local_c < param_2; local_c = local_c + 1) {
+      local_8 = local_8 << 8 ^
+                *(ushort *)(&DAT_00865e18 + (((int)(uint)local_8 >> 8 ^ (int)*param_1) & 0xffU) * 2)
+      ;
+      param_1 = param_1 + 1;
+    }
+  }
+  return local_8;
+}
+
+
+
+=== FUNCTION FUN_006f9440 @ 006f9440 ===
+
+ushort FUN_006f9440(ushort param_1,char *param_2,int param_3)
+
+{
+  int local_8;
+  
+  if (param_3 < 0) {
+    param_1 = 0;
+  }
+  else {
+    for (local_8 = 0; local_8 < param_3; local_8 = local_8 + 1) {
+      param_1 = param_1 << 8 ^
+                *(ushort *)(&DAT_00865e18 + (((int)(uint)param_1 >> 8 ^ (int)*param_2) & 0xffU) * 2)
+      ;
+      param_2 = param_2 + 1;
+    }
+  }
+  return param_1;
+}
+
+
+
+=== FUNCTION FUN_004bddc0 @ 004bddc0 ===
+
+undefined4 FUN_004bddc0(undefined4 *param_1,LPCVOID param_2,LPVOID param_3)
+
+{
+  BOOL BVar1;
+  undefined4 uVar2;
+  DWORD local_8;
+  
+  local_8 = 0;
+  *(undefined1 *)((int)param_3 + 2) = 0xff;
+  BVar1 = WriteFile((HANDLE)*param_1,param_2,0x3ff,&local_8,(LPOVERLAPPED)0x0);
+  if (BVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    BVar1 = ReadFile((HANDLE)*param_1,param_3,0x43,&local_8,(LPOVERLAPPED)0x0);
+    if (BVar1 == 0) {
+      uVar2 = 0;
+    }
+    else {
+      while (*(char *)((int)param_3 + 2) == '\x01') {
+        *(undefined1 *)((int)param_3 + 2) = 0xff;
+        ReadFile((HANDLE)*param_1,param_3,0x43,&local_8,(LPOVERLAPPED)0x0);
+      }
+      if (*(char *)((int)param_3 + 2) == '\0') {
+        uVar2 = 1;
+      }
+      else {
+        uVar2 = 0;
+      }
+    }
+  }
+  return uVar2;
+}
+
+
+
+=== FUNCTION FUN_004bdcf0 @ 004bdcf0 ===
+
+bool FUN_004bdcf0(undefined4 *param_1,LPCVOID param_2)
+
+{
+  BOOL BVar1;
+  DWORD local_8;
+  
+  local_8 = 0;
+  BVar1 = WriteFile((HANDLE)*param_1,param_2,0x3ff,&local_8,(LPOVERLAPPED)0x0);
+  return BVar1 != 0;
+}
+
+
+
+=== FUNCTION FUN_004bdd30 @ 004bdd30 ===
+
+void FUN_004bdd30(undefined4 *param_1)
+
+{
+  BOOL BVar1;
+  undefined1 local_54 [2];
+  char local_52;
+  uint local_c;
+  undefined4 local_8;
+  
+  local_c = DAT_008b87f8 ^ (uint)(local_54 + 0x50);
+  local_8 = 0;
+  local_52 = -1;
+  BVar1 = ReadFile((HANDLE)*param_1,local_54,0x43,&local_8,(LPOVERLAPPED)0x0);
+  if (BVar1 != 0) {
+    while (local_52 == '\x01') {
+      local_52 = -1;
+      ReadFile((HANDLE)*param_1,local_54,0x43,&local_8,(LPOVERLAPPED)0x0);
+    }
+  }
+  __security_check_cookie(local_c ^ (uint)(local_54 + 0x50));
+  return;
+}
+
+
+
+=== FUNCTION FUN_004bdc80 @ 004bdc80 ===
+
+void FUN_004bdc80(undefined2 param_1)
+
+{
+  int iVar1;
+  WCHAR local_214 [260];
+  uint local_c;
+  undefined4 local_8;
+  
+  local_c = DAT_008b87f8 ^ (uint)(local_214 + 0x108);
+  iVar1 = FUN_004bdab0(local_214,0x104,CONCAT22((short)(local_c >> 0x10),param_1));
+  if (iVar1 != 0) {
+    local_8 = CreateFileW(local_214,0xc0000000,3,(LPSECURITY_ATTRIBUTES)0x0,3,0x80,(HANDLE)0x0);
+  }
+  __security_check_cookie(local_c ^ (uint)(local_214 + 0x108));
+  return;
+}
+
+

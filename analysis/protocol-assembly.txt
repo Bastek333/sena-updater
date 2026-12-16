@@ -1,0 +1,288 @@
+
+=== FUNCTION FUN_004bdd30 @ 004bdd30 ===
+004bdd30 PUSH EBP
+004bdd31 MOV EBP,ESP
+004bdd33 SUB ESP,0x50
+004bdd36 MOV EAX,[0x008b87f8]
+004bdd3b XOR EAX,EBP
+004bdd3d MOV dword ptr [EBP + -0x8],EAX
+004bdd40 MOV dword ptr [EBP + -0x4],0x0
+004bdd47 MOV byte ptr [EBP + -0x4e],0xff
+004bdd4b PUSH 0x0
+004bdd4d LEA EAX,[EBP + -0x4]
+004bdd50 PUSH EAX
+004bdd51 PUSH 0x43
+004bdd53 LEA ECX,[EBP + -0x50]
+004bdd56 PUSH ECX
+004bdd57 MOV EDX,dword ptr [EBP + 0x8]
+004bdd5a MOV EAX,dword ptr [EDX]
+004bdd5c PUSH EAX
+004bdd5d CALL dword ptr [0x007f6130]
+004bdd63 TEST EAX,EAX
+004bdd65 JNZ 0x004bdd6b
+004bdd67 XOR EAX,EAX
+004bdd69 JMP 0x004bdda3
+004bdd6b MOVZX ECX,byte ptr [EBP + -0x4e]
+004bdd6f CMP ECX,0x1
+004bdd72 JNZ 0x004bdd92
+004bdd74 MOV byte ptr [EBP + -0x4e],0xff
+004bdd78 PUSH 0x0
+004bdd7a LEA EDX,[EBP + -0x4]
+004bdd7d PUSH EDX
+004bdd7e PUSH 0x43
+004bdd80 LEA EAX,[EBP + -0x50]
+004bdd83 PUSH EAX
+004bdd84 MOV ECX,dword ptr [EBP + 0x8]
+004bdd87 MOV EDX,dword ptr [ECX]
+004bdd89 PUSH EDX
+004bdd8a CALL dword ptr [0x007f6130]
+004bdd90 JMP 0x004bdd6b
+004bdd92 MOVZX EAX,byte ptr [EBP + -0x4e]
+004bdd96 TEST EAX,EAX
+004bdd98 JNZ 0x004bdda1
+004bdd9a MOV EAX,0x1
+004bdd9f JMP 0x004bdda3
+004bdda1 XOR EAX,EAX
+004bdda3 MOV ECX,dword ptr [EBP + -0x8]
+004bdda6 XOR ECX,EBP
+004bdda8 CALL 0x007986f4
+004bddad MOV ESP,EBP
+004bddaf POP EBP
+004bddb0 RET
+
+=== FUNCTION FUN_004bddc0 @ 004bddc0 ===
+004bddc0 PUSH EBP
+004bddc1 MOV EBP,ESP
+004bddc3 PUSH ECX
+004bddc4 MOV dword ptr [EBP + -0x4],0x0
+004bddcb MOV EAX,dword ptr [EBP + 0x10]
+004bddce MOV byte ptr [EAX + 0x2],0xff
+004bddd2 PUSH 0x0
+004bddd4 LEA ECX,[EBP + -0x4]
+004bddd7 PUSH ECX
+004bddd8 PUSH 0x3ff
+004bdddd MOV EDX,dword ptr [EBP + 0xc]
+004bdde0 PUSH EDX
+004bdde1 MOV EAX,dword ptr [EBP + 0x8]
+004bdde4 MOV ECX,dword ptr [EAX]
+004bdde6 PUSH ECX
+004bdde7 CALL dword ptr [0x007f612c]
+004bdded TEST EAX,EAX
+004bddef JNZ 0x004bddf5
+004bddf1 XOR EAX,EAX
+004bddf3 JMP 0x004bde58
+004bddf5 PUSH 0x0
+004bddf7 LEA EDX,[EBP + -0x4]
+004bddfa PUSH EDX
+004bddfb PUSH 0x43
+004bddfd MOV EAX,dword ptr [EBP + 0x10]
+004bde00 PUSH EAX
+004bde01 MOV ECX,dword ptr [EBP + 0x8]
+004bde04 MOV EDX,dword ptr [ECX]
+004bde06 PUSH EDX
+004bde07 CALL dword ptr [0x007f6130]
+004bde0d TEST EAX,EAX
+004bde0f JNZ 0x004bde15
+004bde11 XOR EAX,EAX
+004bde13 JMP 0x004bde58
+004bde15 MOV EAX,dword ptr [EBP + 0x10]
+004bde18 MOVZX ECX,byte ptr [EAX + 0x2]
+004bde1c CMP ECX,0x1
+004bde1f JNZ 0x004bde42
+004bde21 MOV EDX,dword ptr [EBP + 0x10]
+004bde24 MOV byte ptr [EDX + 0x2],0xff
+004bde28 PUSH 0x0
+004bde2a LEA EAX,[EBP + -0x4]
+004bde2d PUSH EAX
+004bde2e PUSH 0x43
+004bde30 MOV ECX,dword ptr [EBP + 0x10]
+004bde33 PUSH ECX
+004bde34 MOV EDX,dword ptr [EBP + 0x8]
+004bde37 MOV EAX,dword ptr [EDX]
+004bde39 PUSH EAX
+004bde3a CALL dword ptr [0x007f6130]
+004bde40 JMP 0x004bde15
+004bde42 MOV ECX,dword ptr [EBP + 0x10]
+004bde45 MOVZX EDX,byte ptr [ECX + 0x2]
+004bde49 TEST EDX,EDX
+004bde4b JNZ 0x004bde56
+004bde4d MOV EAX,0x1
+004bde52 JMP 0x004bde58
+004bde56 XOR EAX,EAX
+004bde58 MOV ESP,EBP
+004bde5a POP EBP
+004bde5b RET
+
+=== FUNCTION FUN_004be510 @ 004be510 ===
+004be510 PUSH EBP
+004be511 MOV EBP,ESP
+004be513 SUB ESP,0x6c
+004be516 MOV EAX,[0x008b87f8]
+004be51b XOR EAX,EBP
+004be51d MOV dword ptr [EBP + -0x1c],EAX
+004be520 MOV dword ptr [EBP + -0xc],0x0
+004be527 MOV dword ptr [EBP + -0x68],0x0
+004be52e MOV dword ptr [EBP + -0x4],0x2710
+004be535 MOV dword ptr [EBP + -0x6c],0x0
+004be53c MOV byte ptr [EBP + -0x11],0x0
+004be540 MOV byte ptr [EBP + -0x5d],0x0
+004be544 MOV EAX,dword ptr [EBP + 0x10]
+004be547 MOV dword ptr [EBP + -0x10],EAX
+004be54a MOV dword ptr [EBP + -0x8],0x0
+004be551 JMP 0x004be55c
+004be553 MOV ECX,dword ptr [EBP + -0x8]
+004be556 ADD ECX,0x1
+004be559 MOV dword ptr [EBP + -0x8],ECX
+004be55c CMP dword ptr [EBP + -0x8],0x1a
+004be560 JNC 0x004be734
+004be566 MOV dword ptr [EBP + -0xc],0x0
+004be56d MOV dword ptr [EBP + -0x68],0x0
+004be574 MOV dword ptr [EBP + -0x6c],0x0
+004be57b MOV byte ptr [EBP + -0x11],0x0
+004be57f MOV byte ptr [EBP + -0x5d],0x0
+004be583 MOV EDX,dword ptr [EBP + 0xc]
+004be586 MOVZX EAX,byte ptr [EDX + 0x2]
+004be58a MOV ECX,dword ptr [EBP + -0x8]
+004be58d CMP dword ptr [ECX*0x8 + 0x8b8078],EAX
+004be594 JNZ 0x004be727
+004be59a MOV EDX,dword ptr [EBP + 0xc]
+004be59d MOV byte ptr [EDX + 0x1],0x3c
+004be5a1 MOV EAX,dword ptr [EBP + -0x8]
+004be5a4 MOV ECX,dword ptr [EAX*0x8 + 0x8b807c]
+004be5ab ADD ECX,0x2
+004be5ae MOV dword ptr [EBP + -0x64],ECX
+004be5b1 PUSH 0x3e
+004be5b3 PUSH 0x0
+004be5b5 LEA EDX,[EBP + -0x5c]
+004be5b8 PUSH EDX
+004be5b9 CALL 0x00798854
+004be5be ADD ESP,0xc
+004be5c1 PUSH 0x3e
+004be5c3 PUSH 0x0
+004be5c5 MOV EAX,dword ptr [EBP + 0x10]
+004be5c8 PUSH EAX
+004be5c9 CALL 0x00798854
+004be5ce ADD ESP,0xc
+004be5d1 MOV ECX,dword ptr [EBP + 0x10]
+004be5d4 MOV byte ptr [ECX + 0x3],0xff
+004be5d8 PUSH 0x3e
+004be5da MOV EDX,dword ptr [EBP + 0xc]
+004be5dd PUSH EDX
+004be5de MOV EAX,dword ptr [EBP + 0x8]
+004be5e1 MOV ECX,dword ptr [EAX]
+004be5e3 PUSH ECX
+004be5e4 CALL 0x00797ee0
+004be5e9 MOVZX EDX,AL
+004be5ec TEST EDX,EDX
+004be5ee JNZ 0x004be5f7
+004be5f0 XOR EAX,EAX
+004be5f2 JMP 0x004be736
+004be5f7 PUSH 0x1
+004be5f9 CALL dword ptr [0x007f6a88]
+004be5ff PUSH 0x1
+004be601 CALL dword ptr [0x007f6134]
+004be607 PUSH 0x1
+004be609 CALL dword ptr [0x007f6a84]
+004be60f MOV EAX,0x1
+004be614 TEST EAX,EAX
+004be616 JZ 0x004be6ec
+004be61c MOV ECX,dword ptr [EBP + -0x68]
+004be61f CMP ECX,dword ptr [EBP + -0x4]
+004be622 JL 0x004be62b
+004be624 XOR EAX,EAX
+004be626 JMP 0x004be736
+004be62b MOV EDX,dword ptr [EBP + -0x68]
+004be62e ADD EDX,0x1
+004be631 MOV dword ptr [EBP + -0x68],EDX
+004be634 PUSH 0x3e
+004be636 PUSH 0x0
+004be638 LEA EAX,[EBP + -0x5c]
+004be63b PUSH EAX
+004be63c CALL 0x00798854
+004be641 ADD ESP,0xc
+004be644 MOV byte ptr [EBP + -0x5c],0x2
+004be648 PUSH 0x3e
+004be64a LEA ECX,[EBP + -0x5c]
+004be64d PUSH ECX
+004be64e MOV EDX,dword ptr [EBP + 0x8]
+004be651 MOV EAX,dword ptr [EDX]
+004be653 PUSH EAX
+004be654 CALL 0x00797ee6
+004be659 MOV DL,byte ptr [EBP + -0x5b]
+004be65c MOV byte ptr [EBP + -0x5d],DL
+004be65f MOVSX EAX,byte ptr [EBP + -0x5d]
+004be663 TEST EAX,EAX
+004be665 JNZ 0x004be66b
+004be667 JMP 0x004be6cf
+004be66b MOVSX ECX,byte ptr [EBP + -0x11]
+004be66f TEST ECX,ECX
+004be671 JNZ 0x004be67f
+004be673 MOV EDX,dword ptr [EBP + -0x10]
+004be676 MOV AL,byte ptr [EBP + -0x5c]
+004be679 MOV byte ptr [EDX],AL
+004be67b MOV byte ptr [EBP + -0x11],0x1
+004be67f MOVSX ECX,byte ptr [EBP + -0x5d]
+004be683 PUSH ECX
+004be684 LEA EDX,[EBP + -0x5a]
+004be687 PUSH EDX
+004be688 MOV EAX,dword ptr [EBP + -0x6c]
+004be68b MOV ECX,dword ptr [EBP + -0x10]
+004be68e LEA EDX,[ECX + EAX*0x1 + 0x2]
+004be692 PUSH EDX
+004be693 CALL 0x00798884
+004be698 ADD ESP,0xc
+004be69b MOVSX EAX,byte ptr [EBP + -0x5d]
+004be69f ADD EAX,dword ptr [EBP + -0x6c]
+004be6a2 MOV dword ptr [EBP + -0x6c],EAX
+004be6a5 MOV ECX,dword ptr [EBP + -0x10]
+004be6a8 MOV DL,byte ptr [EBP + -0x6c]
+004be6ab MOV byte ptr [ECX + 0x1],DL
+004be6ae MOV EAX,dword ptr [EBP + -0x64]
+004be6b1 SUB EAX,dword ptr [EBP + -0x6c]
+004be6b4 MOV dword ptr [EBP + -0x18],EAX
+004be6b7 CMP dword ptr [EBP + -0x18],0x0
+004be6bb JLE 0x004be6c3
+004be6bd JMP 0x004be6cf
+004be6c3 CMP dword ptr [EBP + -0x18],0x0
+004be6c7 JGE 0x004be6cd
+004be6c9 JMP 0x004be727
+004be6cd JMP 0x004be6ec
+004be6cf PUSH 0x1
+004be6d1 CALL dword ptr [0x007f6a88]
+004be6d7 PUSH 0x1
+004be6d9 CALL dword ptr [0x007f6134]
+004be6df PUSH 0x1
+004be6e1 CALL dword ptr [0x007f6a84]
+004be6e7 JMP 0x004be60f
+004be6ec MOV ECX,dword ptr [EBP + 0x10]
+004be6ef MOVZX EDX,byte ptr [ECX]
+004be6f2 CMP EDX,0x2
+004be6f5 JZ 0x004be6fb
+004be6f7 XOR EAX,EAX
+004be6f9 JMP 0x004be736
+004be6fb MOV EAX,dword ptr [EBP + 0x10]
+004be6fe MOVZX ECX,byte ptr [EAX + 0x2]
+004be702 MOV EDX,dword ptr [EBP + 0xc]
+004be705 MOVZX EAX,byte ptr [EDX + 0x2]
+004be709 CMP ECX,EAX
+004be70b JZ 0x004be711
+004be70d XOR EAX,EAX
+004be70f JMP 0x004be736
+004be711 MOV ECX,dword ptr [EBP + 0x10]
+004be714 MOVZX EDX,byte ptr [ECX + 0x3]
+004be718 TEST EDX,EDX
+004be71a JZ 0x004be720
+004be71c XOR EAX,EAX
+004be71e JMP 0x004be736
+004be720 MOV EAX,0x1
+004be725 JMP 0x004be736
+004be727 PUSH 0x0
+004be729 CALL dword ptr [0x007f6134]
+004be72f JMP 0x004be553
+004be734 XOR EAX,EAX
+004be736 MOV ECX,dword ptr [EBP + -0x1c]
+004be739 XOR ECX,EBP
+004be73b CALL 0x007986f4
+004be740 MOV ESP,EBP
+004be742 POP EBP
+004be743 RET

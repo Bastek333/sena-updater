@@ -1,0 +1,17 @@
+2026-12-16 20:08:48.837 +01:00 All three 4.5.2 components verified by size and SHA-256.
+2026-12-16 20:08:48.976 +01:00 Version response before: 04-05-02-01
+2026-12-16 20:08:48.976 +01:00 Sending update initialization (50).
+2026-12-16 20:08:52.038 +01:00 Mesh begin (05).
+2026-12-16 20:09:28.884 +01:00 Mesh CRC-acknowledged: 113564/1135276 bytes (10%).
+2026-12-16 20:09:58.689 +01:00 Mesh CRC-acknowledged: 227070/1135276 bytes (20%).
+2026-12-16 20:10:28.071 +01:00 Mesh CRC-acknowledged: 340634/1135276 bytes (30%).
+2026-12-16 20:10:57.439 +01:00 Mesh CRC-acknowledged: 454140/1135276 bytes (40%).
+2026-12-16 20:11:27.094 +01:00 Mesh CRC-acknowledged: 567646/1135276 bytes (50%).
+2026-12-16 20:11:56.988 +01:00 Mesh CRC-acknowledged: 681210/1135276 bytes (60%).
+2026-12-16 20:12:26.429 +01:00 Mesh CRC-acknowledged: 794716/1135276 bytes (70%).
+2026-12-16 20:12:56.382 +01:00 Mesh CRC-acknowledged: 908222/1135276 bytes (80%).
+2026-12-16 20:13:26.029 +01:00 Mesh CRC-acknowledged: 1021786/1135276 bytes (90%).
+2026-12-16 20:13:55.475 +01:00 Mesh CRC-acknowledged: 1135276/1135276 bytes (100%).
+2026-12-16 20:13:55.475 +01:00 Mesh final CRC (5B): A31D
+2026-12-16 20:13:55.637 +01:00 Mesh restart (08).
+2026-12-16 20:13:55.652 +01:00 FAILED: Mesh input report failed (Win32 31).

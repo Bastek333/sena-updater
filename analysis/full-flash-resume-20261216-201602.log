@@ -1,0 +1,35 @@
+2026-12-16 20:16:03.028 +01:00 Main and voice components verified; resuming after interrupted mesh restart.
+2026-12-16 20:16:03.164 +01:00 Version response before: 04-05-02-01
+2026-12-16 20:16:03.219 +01:00 Mesh 0A response: 0A-00-01
+2026-12-16 20:16:03.220 +01:00 Sending main image.
+2026-12-16 20:16:03.220 +01:00 Sending begin (05, selector 00).
+2026-12-16 20:16:05.454 +01:00 Data acknowledged: 106995/1062186 bytes (10%).
+2026-12-16 20:16:07.644 +01:00 Data acknowledged: 212971/1062186 bytes (20%).
+2026-12-16 20:16:09.825 +01:00 Data acknowledged: 318947/1062186 bytes (30%).
+2026-12-16 20:16:12.037 +01:00 Data acknowledged: 424923/1062186 bytes (40%).
+2026-12-16 20:16:14.249 +01:00 Data acknowledged: 531918/1062186 bytes (50%).
+2026-12-16 20:16:16.448 +01:00 Data acknowledged: 637894/1062186 bytes (60%).
+2026-12-16 20:16:18.639 +01:00 Data acknowledged: 743870/1062186 bytes (70%).
+2026-12-16 20:16:20.833 +01:00 Data acknowledged: 849846/1062186 bytes (80%).
+2026-12-16 20:16:23.053 +01:00 Data acknowledged: 956841/1062186 bytes (90%).
+2026-12-16 20:16:25.249 +01:00 Data acknowledged: 1062186/1062186 bytes (100%).
+2026-12-16 20:16:25.249 +01:00 Sending end (07).
+2026-12-16 20:16:25.270 +01:00 Sending voice image.
+2026-12-16 20:16:25.270 +01:00 Sending begin (05, selector 01).
+2026-12-16 20:16:36.093 +01:00 Data acknowledged: 521728/5211712 bytes (10%).
+2026-12-16 20:16:46.882 +01:00 Data acknowledged: 1042437/5211712 bytes (20%).
+2026-12-16 20:16:57.683 +01:00 Data acknowledged: 1564165/5211712 bytes (30%).
+2026-12-16 20:17:08.456 +01:00 Data acknowledged: 2084874/5211712 bytes (40%).
+2026-12-16 20:17:19.265 +01:00 Data acknowledged: 2606602/5211712 bytes (50%).
+2026-12-16 20:17:30.061 +01:00 Data acknowledged: 3127311/5211712 bytes (60%).
+2026-12-16 20:17:40.869 +01:00 Data acknowledged: 3649039/5211712 bytes (70%).
+2026-12-16 20:17:51.634 +01:00 Data acknowledged: 4169748/5211712 bytes (80%).
+2026-12-16 20:18:02.429 +01:00 Data acknowledged: 4691476/5211712 bytes (90%).
+2026-12-16 20:18:13.210 +01:00 Data acknowledged: 5211712/5211712 bytes (100%).
+2026-12-16 20:18:13.210 +01:00 Sending end (07).
+2026-12-16 20:18:13.231 +01:00 Finalizing main and voice (08).
+2026-12-16 20:18:13.252 +01:00 Finalization acknowledged; flash persistence is not verified.
+2026-12-16 20:18:13.252 +01:00 Waiting 65 seconds before re-identification.
+2026-12-16 20:19:18.384 +01:00 Version response after: 04-05-02-01
+2026-12-16 20:19:18.384 +01:00 Version response unchanged.
+2026-12-16 20:19:18.384 +01:00 Transfer completed with acknowledgements. Persistent flash and startup are unverified.

@@ -1,0 +1,64 @@
+
+=== FUNCTION FUN_004bdab0 @ 004bdab0 ===
+
+void FUN_004bdab0(wchar_t *param_1,undefined4 param_2,short param_3)
+
+{
+  char cVar1;
+  BOOL BVar2;
+  GUID local_a0;
+  HANDLE local_90;
+  _SP_DEVICE_INTERFACE_DATA local_8c;
+  int local_70;
+  PSP_DEVICE_INTERFACE_DETAIL_DATA_W local_6c;
+  undefined4 local_68;
+  short local_64;
+  short local_62;
+  short local_5c;
+  short local_5a;
+  uint local_18;
+  HDEVINFO local_14;
+  undefined4 local_10;
+  size_t local_c;
+  undefined4 local_8;
+  
+  local_18 = DAT_008b87f8 ^ (int)register0x00000010 - 4U;
+  local_70 = 0;
+  HidD_GetHidGuid(&local_a0);
+  local_14 = SetupDiGetClassDevsW(&local_a0,(PCWSTR)0x0,(HWND)0x0,0x12);
+  local_8c.cbSize = 0x1c;
+  local_8 = 0;
+  while( true ) {
+    BVar2 = SetupDiEnumDeviceInterfaces(local_14,(PSP_DEVINFO_DATA)0x0,&local_a0,local_8,&local_8c);
+    if ((BVar2 == 0) || (local_70 != 0)) break;
+    SetupDiGetDeviceInterfaceDetailW
+              (local_14,&local_8c,(PSP_DEVICE_INTERFACE_DETAIL_DATA_W)0x0,0,&local_c,
+               (PSP_DEVINFO_DATA)0x0);
+    local_6c = malloc(local_c);
+    local_6c->cbSize = 6;
+    SetupDiGetDeviceInterfaceDetailW
+              (local_14,&local_8c,local_6c,local_c,(PDWORD)0x0,(PSP_DEVINFO_DATA)0x0);
+    local_90 = CreateFileW(local_6c->DevicePath,0xc0000000,3,(LPSECURITY_ATTRIBUTES)0x0,3,0x80,
+                           (HANDLE)0x0);
+    local_68 = 0xc;
+    cVar1 = HidD_GetAttributes(local_90,&local_68);
+    if (((cVar1 != '\0') && (local_62 == param_3)) && (local_64 == 0x92b)) {
+      HidD_GetPreparsedData(local_90,&local_10);
+      HidP_GetCaps(local_10,&local_5c);
+      if ((local_5a == -0x100) && (local_5c == 1)) {
+        if (param_1 != (wchar_t *)0x0) {
+          wcscpy_s(param_1,0x104,local_6c->DevicePath);
+        }
+        local_70 = 1;
+      }
+    }
+    CloseHandle(local_90);
+    free(local_6c);
+    local_8 = local_8 + 1;
+  }
+  SetupDiDestroyDeviceInfoList(local_14);
+  __security_check_cookie(local_18 ^ (int)register0x00000010 - 4U);
+  return;
+}
+
+
